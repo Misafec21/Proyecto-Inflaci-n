@@ -1,8 +1,5 @@
--- =============================================================================
--- Proyecto  : Inflacion_Mexico - UABC - Grupo 952
--- ARCHIVO   : economia_sexenios_mx.sql
--- Generado  : 2026-12-01 11:58 con inyeccion.py
--- Descripción:
+
+
 --   Base de datos COMPLETA: estructura (5 tablas en 3FN y 3 vistas) y todos
 --   los datos reales extraídos de la API de Banxico como INSERTs.
 --   Para revisarla basta con ejecutar este archivo en MySQL:
