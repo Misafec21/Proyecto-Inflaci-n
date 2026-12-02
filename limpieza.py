@@ -1,8 +1,4 @@
-# =============================================================================
-# Proyecto  : Inflacion_Mexico - UABC - Grupo 952
-# Integrantes: Soberanis Arteaga Jesús Antonio, Misael Alejandro Felix Camacho,
-#              Leonel Antonio Mendoza Gonzalez
-#
+
 # ARCHIVO: limpieza.py
 # DESCRIPCIÓN: Limpia y estandariza los datos crudos con pandas:
 #   - Quita valores "N/E" (no existe) y convierte textos a números.
