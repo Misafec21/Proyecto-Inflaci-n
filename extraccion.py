@@ -1,8 +1,4 @@
-# =============================================================================
-# Proyecto  : Inflacion_Mexico - UABC - Grupo 952
-# Integrantes: Soberanis Arteaga Jesús Antonio, Misael Alejandro Felix Camacho,
-#              Leonel Antonio Mendoza Gonzalez
-#
+
 # ARCHIVO: extraccion.py
 # DESCRIPCIÓN: Descarga de la API del SIE de Banxico (librería requests)
 #              las 3 series del proyecto y las guarda "en crudo" (sin limpiar):
