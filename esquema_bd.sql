@@ -1,9 +1,4 @@
--- =============================================================================
--- Proyecto  : Inflacion_Mexico - UABC - Grupo 952
--- Integrantes: Soberanis Arteaga Jesús Antonio, Misael Alejandro Felix Camacho,
---              Leonel Antonio Mendoza Gonzalez
--- ARCHIVO   : esquema_bd.sql
--- Descripción:
+
 --   Estructura de la base de datos economia_sexenios_mx en tercera forma
 --   normal (3FN): 4 tablas de catálogo, 1 tabla de hechos y 3 vistas que
 --   alimentan los dashboards. Este archivo NO trae datos; lo ejecuta
