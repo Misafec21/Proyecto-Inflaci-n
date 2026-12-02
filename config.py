@@ -1,13 +1,4 @@
-# =============================================================================
-# Proyecto  : Inflacion_Mexico - Inflación, salario mínimo y dólar en
-#             México en los últimos tres sexenios
-# Universidad: UABC - Facultad de Contaduría y Administración
-# Grupo     : 952
-# Integrantes:
-#   - Soberanis Arteaga Jesús Antonio
-#   - Misael Alejandro Felix Camacho
-#   - Leonel Antonio Mendoza Gonzalez
-#
+
 # ARCHIVO: config.py
 # DESCRIPCIÓN: Configuración central. Todos los demás archivos leen de aquí:
 #   1) Carpetas donde se guardan los datos.
