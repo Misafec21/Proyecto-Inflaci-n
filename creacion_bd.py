@@ -1,8 +1,4 @@
-# =============================================================================
-# Proyecto  : Inflacion_Mexico - UABC - Grupo 952
-# Integrantes: Soberanis Arteaga Jesús Antonio, Misael Alejandro Felix Camacho,
-#              Leonel Antonio Mendoza Gonzalez
-#
+
 # ARCHIVO: creacion_bd.py
 # DESCRIPCIÓN: Prepara MySQL para recibir los datos (mysql-connector-python):
 #   1) Borra la base economia_sexenios_mx si ya existía, para empezar siempre

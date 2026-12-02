@@ -1,8 +1,4 @@
-# =============================================================================
-# Proyecto  : Inflacion_Mexico - UABC - Grupo 952
-# Integrantes: Soberanis Arteaga Jesús Antonio, Misael Alejandro Felix Camacho,
-#              Leonel Antonio Mendoza Gonzalez
-#
+
 # ARCHIVO: dashboards.py
 # DESCRIPCIÓN: Aplicación web en Streamlit con 3 dashboards que leen las
 #              vistas de MySQL y comparan los últimos tres sexenios:
