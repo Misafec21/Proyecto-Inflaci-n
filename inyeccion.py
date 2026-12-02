@@ -1,8 +1,4 @@
-# =============================================================================
-# Proyecto  : Inflacion_Mexico - UABC - Grupo 952
-# Integrantes: Soberanis Arteaga Jesús Antonio, Misael Alejandro Felix Camacho,
-#              Leonel Antonio Mendoza Gonzalez
-#
+
 # ARCHIVO: inyeccion.py
 # DESCRIPCIÓN: Mete los datos limpios (datos/limpios) a MySQL con
 #              mysql-connector-python. Requiere haber creado antes la base
